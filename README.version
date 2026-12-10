@@ -1,3 +1,7 @@
-URL: https://www.sqlite.org/2021/sqlite-amalgamation-3360000.zip
-Version: 3.36.0
+URL: https://sqlite.org/2023/sqlite-autoconf-3420000.tar.gz
+Version: 3.42.0
 BugComponent: 24950
+
+Izumi imports LineageOS 18.1 security-backported SQLite 3.42.1 from
+b2158c9779b12617fbf1e76d5f605991a65a3ee7. The archive URL above is its
+base release, not a claim that the unpatched archive contains these fixes.
